@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:1.26
+          image: vnreddy1234/app2:1.0.0
           ports:
             - containerPort: 80
 ---
@@ -33,7 +33,7 @@ spec:
   selector:
     project: roboshop
     environment: dev
-  port:
+  ports:
     - protocol: TCP
       port: 80
       targetPort: 80
